@@ -1,0 +1,17 @@
+:root {
+    --white: #FFFFFF;
+    --blue: #0055A4;
+    --red: #EF4135;
+}
+.responsive-nav .nav-list {
+  display: flex;
+  list-style: none;
+}
+@media (max-width: 600px) {
+  .responsive-nav .nav-list {
+    display: none;
+  }
+  .responsive-nav .menu-togle {
+    display: block;
+  }
+}
