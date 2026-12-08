@@ -3,6 +3,8 @@
   --blue: #0055a4;
   --red: #ef4135;
   --black: #000000;
+  --iceblue: #f8fcff;
+  --link: #0000ee;
 }
 * {
   margin: 0;
@@ -11,6 +13,7 @@
 html {
   font-family: Arial, Helvetica, sans-serif;
   color: var(--blue);
+  background-color: var(--iceblue);
 }
 
 /* navigation bar */
@@ -55,7 +58,7 @@ nav .active-page {
 .close-button {
   display: none;
 }
-@media (max-width: 350px) {
+@media (max-width: 400px) {
   .nav-div {
     display: none;
     flex-direction: column;
@@ -63,7 +66,7 @@ nav .active-page {
     position: fixed;
     top: 0;
     right: 0;
-    width: 100px;
+    width: auto;
     height: auto;
     background-color: var(--white);
     border: 2px solid var(--blue);
@@ -74,7 +77,7 @@ nav .active-page {
     height: auto;
     width: 100%;
     padding: 15px 30px;
-    justify-content: flex-end;
+    align-items: center;
   }
   .open-button,
   .close-button {
@@ -89,9 +92,11 @@ nav .active-page {
 /* text section */
 
 .text-div {
-  width: 100%;
+  max-width: 800px;
   text-align: left;
-  h1, h2 {
+  margin: 0px auto;
+  h1,
+  h2 {
     margin: 20px;
   }
   p {
@@ -100,7 +105,61 @@ nav .active-page {
     padding: 15px;
     color: var(--black);
   }
-  hr {
-    color: var(--blue);
+  a {
+    text-decoration: none;
+    color: var(--link);
   }
+  a:hover {
+    text-decoration: underline;
+  }
+}
+hr {
+  color: var(--blue);
+  margin-bottom: 20px;
+}
+.table-div {
+  max-width: 800px;
+  text-align: center;
+  margin: 0px auto;
+  table{
+    margin: 0px auto;
+  }
+  th, td {
+    vertical-align: top;
+    text-align: left;
+  }
+  th, td {
+    padding: 10px;
+  }
+  td {
+    padding-left: max(100px);
+    color: var(--black);
+  }
+}
+
+/* image section */
+
+.index-img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  margin: auto;
+  display: flex;
+}
+.profile-img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  margin: auto;
+  margin-bottom: 20px;
+  display: flex;
+  border: 2px solid var(--blue);
+}
+.awards-img {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  margin: auto;
+  display: flex;
+  border: 2px solid var(--blue);
 }
