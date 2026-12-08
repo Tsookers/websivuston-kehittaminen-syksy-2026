@@ -3,9 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="main.css" />
     <title>Honors and Awards</title>
 </head>
 <body>
+    <nav>
+      <input type="checkbox" id="menubar" />
+      <label for="menubar" class="open-button">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          height="24px"
+          width="24px"
+          fill="#0055A4"
+        >
+          <path d="M3,18V16H21v2H3Zm0-5V11H21v2H3ZM3,8V6H21V8H3Z" />
+        </svg>
+      </label>
+      <div class="nav-div">
+        <label for="menubar" class="close-button">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            height="24px"
+            width="24px"
+            fill="#0055A4"
+          >
+            <path d="M3,18V16H21v2H3Zm0-5V11H21v2H3ZM3,8V6H21V8H3Z" />
+          </svg>
+        </label>
+        <a href="index.html">Home</a>
+        <a href="profile.html">Profile</a>
+        <a href="career.html">Career</a>
+        <a class="active-page" href="awards.html">Honors</a>
+      </div>
+    </nav>
     <p>text</p>
 </body>
 </html>
