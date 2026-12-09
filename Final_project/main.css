@@ -4,7 +4,6 @@
   --red: #ef4135;
   --black: #000000;
   --iceblue: #f8fcff;
-  --link: #0000ee;
 }
 * {
   margin: 0;
@@ -110,7 +109,6 @@ nav .active-page {
   }
   a {
     text-decoration: none;
-    color: var(--link);
   }
   a:hover {
     text-decoration: underline;
