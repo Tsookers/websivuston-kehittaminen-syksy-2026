@@ -3,16 +3,15 @@
   --blue: #0055a4;
   --red: #ef4135;
   --black: #000000;
-  --iceblue: #f8fcff;
 }
 * {
   margin: 0;
   padding: 0;
 }
-html {
+body {
   font-family: Arial, Helvetica, sans-serif;
   color: var(--blue);
-  background-color: var(--iceblue);
+  background: var(--white);
 }
 
 /* navigation bar */
@@ -154,7 +153,7 @@ nav .active-page {
 
 /* image section */
 
-.index-img, .profile-img, .arwards-img {
+.index-img, .profile-img, .awards-img {
   width: 100%;
   height: auto;
   margin: auto;
