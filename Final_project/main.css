@@ -91,11 +91,7 @@ nav .active-page {
     flex-direction: column;
     align-items: flex-end;
     position: fixed;
-<<<<<<< HEAD
     top: -250px;
-=======
-    top: 49px;
->>>>>>> ae1dc6ceeadfa067ce5831fc5ed7ec3a9e200200
     right: 0;
     z-index: 4;
     width: auto;
