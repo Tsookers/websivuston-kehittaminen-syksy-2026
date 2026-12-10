@@ -18,7 +18,9 @@ body {
 
 nav {
   height: 50px;
-  background-color: var(--white);
+  width: 100%;
+  top: 0px;
+  background-color: solid var(--white);
   border-bottom: solid 3px var(--blue);
   box-shadow:
     0 0 0 3px var(--white),
@@ -26,6 +28,9 @@ nav {
   display: flex;
   justify-content: flex-end;
   align-items: center;
+}
+.label-div {
+  background-color: var(--red);
 }
 .nav-div {
   height: 100%;
@@ -54,19 +59,40 @@ nav .active-page {
 #menubar {
   display: none;
 }
-.open-button,
-.close-button {
+.open-button {
   display: none;
+  margin: auto;
+  height: 50px;
+  width: 50px;
+  background-color: var(--white);
+  border-bottom: solid 3px var(--blue);
+  box-shadow:
+    0 0 0 3px var(--white),
+    0 0 0 6px var(--red);
+  clip-path: inset(-10px -10px -10px 0px);
+}
+.bar-div {
+  display: none;
+  margin: auto;
+  background-color: var(--white);
+  height: 50px;
+  width: 100%;
+  justify-content: flex-end;
+  flex-direction: row;
+  border-bottom: solid 3px var(--blue);
+  box-shadow:
+    0 0 0 3px var(--white),
+    0 0 0 6px var(--red);
+  clip-path: inset(0 0 -10px -10px);
 }
 @media (max-width: 420px) {
   .nav-div {
-    display: none;
     flex-direction: column;
     align-items: flex-end;
     position: fixed;
-    top: 53px;
+    top: -250px;
     right: 0;
-    z-index: 2;
+    z-index: 4;
     width: auto;
     height: 200px;
     background-color: var(--white);
@@ -77,6 +103,7 @@ nav .active-page {
       0 0 0 3px var(--white),
       0 0 0 6px var(--red);
     clip-path: inset(6px 0px -10px -10px);
+    transition: 0.7s ease-out;
   }
   nav a {
     box-sizing: border-box;
@@ -85,20 +112,38 @@ nav .active-page {
     padding: 15px 30px;
     align-items: center;
   }
-  .open-button,
-  .close-button {
+  .open-button {
     display: block;
-    padding: 9px;
+    z-index: 6;
+  }
+  .bar-div {
+    display: block;
+    z-index: 6;
   }
 }
 #menubar:checked ~ .nav-div {
-  display: flex;
+  top: 53px;
+}
+#menubar:checked ~ #close-nav,
+#close-nav2 {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+#menubar:checked ~ #close-nav {
+  height: 100%;
+  z-index: 2;
+}
+#menubar:checked ~ #close-nav2 {
+  height: 56px;
+  z-index: 8;
 }
 
 /* text section */
 
 .text-div {
-  max-width: 800px;
+  max-width: 1000px;
   text-align: left;
   margin: 20px auto;
   h2 {
@@ -125,13 +170,13 @@ nav .active-page {
     0 0 0 9px var(--red);
   clip-path: inset(0px -10px -10px 0);
   h1 {
-    max-width: 800px;
+    max-width: 1000px;
     margin: 0px auto;
     padding-bottom: 10px;
   }
 }
 .table-div {
-  max-width: 800px;
+  max-width: 1000px;
   text-align: center;
   margin: 0px auto;
   table {
@@ -154,7 +199,9 @@ nav .active-page {
 
 /* image section */
 
-.index-img, .profile-img, .awards-img {
+.index-img,
+.profile-img,
+.awards-img {
   width: 100%;
   height: auto;
   margin: auto;
