@@ -70,7 +70,7 @@ nav .active-page {
   box-shadow:
     0 0 0 3px var(--white),
     0 0 0 6px var(--red);
-  clip-path: inset(-10px -10px -10px 0px);
+  clip-path: inset(-10px -10px -10px 0);
 }
 .bar-div {
   display: none;
@@ -84,7 +84,7 @@ nav .active-page {
   box-shadow:
     0 0 0 3px var(--white),
     0 0 0 6px var(--red);
-  clip-path: inset(0 0 -10px -10px);
+  clip-path: inset(0 -10px -10px -10px);
 }
 @media (max-width: 420px) {
   .nav-div {
