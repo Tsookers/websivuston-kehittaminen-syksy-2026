@@ -195,9 +195,11 @@ nav .active-page {
   td {
     padding: 10px;
   }
+  th {
+    color: var(--blue)
+  }
   td {
     padding-left: max(100px);
-    color: var(--black);
   }
 }
 
@@ -222,6 +224,7 @@ nav .active-page {
 }
 .index-img {
   max-width: 400px;
+  margin-top: 50px;
 }
 .profile-img, .career-img {
   max-width: 300px;
